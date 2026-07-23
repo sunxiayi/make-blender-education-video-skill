@@ -4,6 +4,20 @@ An installable Codex skill for producing English, cinematic educational animatio
 
 The skill guides Codex through the full production process: collecting a precise brief, researching and fact-checking the subject, finding reusable Blender workflows on GitHub, designing the explanation, building the scene, approving one representative frame, animating, burning in subtitles, and verifying the final video.
 
+## Demos
+
+These videos were created with the Codex and Blender workflow captured by this skill. Click a preview to open the original 4K MP4.
+
+| Inside NVIDIA H100 | How the heart pumps blood |
+|---|---|
+| [![Inside NVIDIA H100 cinematic Blender explainer](demos/thumbnails/nvidia-h100.jpg)](https://github.com/sunxiayi/make-blender-education-video-skill/releases/download/demos-v1/inside_nvidia_h100_60s_english_kokoro_4k.mp4) | [![How the heart pumps blood cinematic Blender explainer](demos/thumbnails/heart-blood-flow.jpg)](https://github.com/sunxiayi/make-blender-education-video-skill/releases/download/demos-v1/how_the_heart_pumps_blood_v4_60s_bilingual_4k.mp4) |
+| 60 seconds, English | 60 seconds, English and Chinese |
+
+| How a four-stroke engine works | How a typical American house is built |
+|---|---|
+| [![How a four-stroke engine works cinematic Blender explainer](demos/thumbnails/four-stroke-engine.jpg)](https://github.com/sunxiayi/make-blender-education-video-skill/releases/download/demos-v1/how_a_four_stroke_engine_works_4k_no_speed.mp4) | [![How a typical American house is built cinematic Blender explainer](demos/thumbnails/american-house.jpg)](https://github.com/sunxiayi/make-blender-education-video-skill/releases/download/demos-v1/how_a_typical_american_house_is_built_4k.mp4) |
+| 62 seconds, native-speed narration | 92 seconds |
+
 ## What it enforces
 
 - English cinematic explainers only
@@ -63,7 +77,7 @@ The Python utilities initialize a safe project structure, assemble a frame-exact
 
 The skill requires Codex to inspect third-party repositories, code, dependencies, asset provenance, and licenses before reuse. A repository license may not cover every bundled model, texture, dataset, font, or audio file.
 
-No third-party Blender models or video references are included in this repository. External projects mentioned by the skill are discovery candidates, not dependencies or factual authorities.
+No third-party Blender models or reference videos are bundled with the installable skill. Demo videos are published separately as GitHub Release assets. External projects mentioned by the skill are discovery candidates, not dependencies or factual authorities.
 
 ## License
 
