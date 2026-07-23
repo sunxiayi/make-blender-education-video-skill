@@ -1,6 +1,6 @@
 ---
 name: make-blender-education-video
-description: Create high-detail, fact-checked, English cinematic educational animations in Blender for science, engineering, architecture, construction, manufacturing, machines, infrastructure, energy, medicine, biology, computing, and other complex systems. Use when Codex must research or use supplied references, search GitHub for reusable topic-specific Blender workflows and assets, design a visual explanation, match a user-provided video or style direction, build a realistic or stylized Blender scene, burn in readable subtitles, secure approval of one representative frame, and deliver a verified 4K explainer.
+description: Create high-detail, fact-checked, English cinematic educational animations in Blender for science, engineering, architecture, construction, manufacturing, machines, infrastructure, energy, medicine, biology, computing, and other complex systems. Use when the agent must research or use supplied references, search GitHub for reusable topic-specific Blender workflows and assets, design a visual explanation, match a user-provided video or style direction, build a realistic or stylized Blender scene, burn in readable subtitles, secure approval of one representative frame, and deliver a verified 4K explainer.
 ---
 
 # Make Blender Education Video
@@ -23,7 +23,7 @@ Before researching, planning, opening Blender, or creating an artifact, ask the 
 2. **Audience:** Who are the target viewers, and what can they already be expected to know?
 3. **Learning outcome:** What should viewers be able to explain after watching?
 4. **Visual reference:** Ask the user to upload or link an example video for quality, detailing, camera, lighting, and pacing reference, or describe the desired style in concrete terms. Require one of these before continuing.
-5. **Research approach:** Ask whether Codex should research the subject, the user will supply reference articles, URLs, or files, or both. Ask the user to attach or link every source they want used.
+5. **Research approach:** Ask whether the agent should research the subject, the user will supply reference articles, URLs, or files, or both. Ask the user to attach or link every source they want used.
 
 Also confirm any choice that changes factual content, such as jurisdiction, construction system, species, machine variant, historical period, or required level of abstraction. Wait for the user's answers before continuing.
 
@@ -45,7 +45,7 @@ After the intake and before production, verify that Blender, Python 3.9 or newer
 
 ### 1. Establish the evidence boundary
 
-Use the research approach chosen by the user. When Codex researches, use authoritative primary sources for every factual detail. Treat user-provided sources as required inputs, but do not assume they are correct; cross-check them when the user permits outside research. If the user restricts research to supplied material, omit or clearly flag anything those materials cannot verify.
+Use the research approach chosen by the user. When the agent researches, use authoritative primary sources for every factual detail. Treat user-provided sources as required inputs, but do not assume they are correct; cross-check them when the user permits outside research. If the user restricts research to supplied material, omit or clearly flag anything those materials cannot verify.
 
 Create a claim ledger covering narration, on-screen text, geometry, materials, proportions, sequence, motion, causal relationships, numbers, and symbolic visual encodings. Each entry must include its source and one of these statuses:
 
