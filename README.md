@@ -6,17 +6,39 @@ The skill guides an AI coding agent through the full production process: collect
 
 ## Demos
 
-These videos were created with the AI-agent and Blender workflow captured by this skill. Click a preview to open the original 4K MP4.
+These videos were created with the AI-agent and Blender workflow captured by this skill. The embedded previews are lightweight 540p versions; each demo also links to its original 4K MP4.
 
-| Inside NVIDIA H100 | How the heart pumps blood |
-|---|---|
-| [![Inside NVIDIA H100 cinematic Blender explainer](demos/thumbnails/nvidia-h100.jpg)](https://github.com/sunxiayi/make-blender-education-video-skill/releases/download/demos-v1/inside_nvidia_h100_60s_english_kokoro_4k.mp4) | [![How the heart pumps blood cinematic Blender explainer](demos/thumbnails/heart-blood-flow.jpg)](https://github.com/sunxiayi/make-blender-education-video-skill/releases/download/demos-v1/how_the_heart_pumps_blood_v4_60s_bilingual_4k.mp4) |
-| 60 seconds, English | 60 seconds, English and Chinese |
+### Inside NVIDIA H100
 
-| How a four-stroke engine works | How a typical American house is built |
-|---|---|
-| [![How a four-stroke engine works cinematic Blender explainer](demos/thumbnails/four-stroke-engine.jpg)](https://github.com/sunxiayi/make-blender-education-video-skill/releases/download/demos-v1/how_a_four_stroke_engine_works_4k_no_speed.mp4) | [![How a typical American house is built cinematic Blender explainer](demos/thumbnails/american-house.jpg)](https://github.com/sunxiayi/make-blender-education-video-skill/releases/download/demos-v1/how_a_typical_american_house_is_built_4k.mp4) |
-| 62 seconds, native-speed narration | 92 seconds |
+60 seconds, English.
+
+https://github.com/user-attachments/assets/952a50de-8dce-4ac0-97fb-eaf98bd62518
+
+[Open the original 4K MP4](https://github.com/sunxiayi/make-blender-education-video-skill/releases/download/demos-v1/inside_nvidia_h100_60s_english_kokoro_4k.mp4)
+
+### How the heart pumps blood
+
+60 seconds, English and Chinese.
+
+https://github.com/user-attachments/assets/6a985ffb-cf25-4d71-a288-d47c0d51c06f
+
+[Open the original 4K MP4](https://github.com/sunxiayi/make-blender-education-video-skill/releases/download/demos-v1/how_the_heart_pumps_blood_v4_60s_bilingual_4k.mp4)
+
+### How a four-stroke engine works
+
+62 seconds, native-speed narration.
+
+https://github.com/user-attachments/assets/4327dd1f-db69-49b5-bb6e-58f5cfea0fa0
+
+[Open the original 4K MP4](https://github.com/sunxiayi/make-blender-education-video-skill/releases/download/demos-v1/how_a_four_stroke_engine_works_4k_no_speed.mp4)
+
+### How a typical American house is built
+
+92 seconds.
+
+https://github.com/user-attachments/assets/b3fceacd-7802-4b4a-a04b-cfa32c663cdd
+
+[Open the original 4K MP4](https://github.com/sunxiayi/make-blender-education-video-skill/releases/download/demos-v1/how_a_typical_american_house_is_built_4k.mp4)
 
 ## What it enforces
 
