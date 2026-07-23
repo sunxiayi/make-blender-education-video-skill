@@ -1,6 +1,6 @@
 # Make Blender Education Video
 
-An installable Codex and Claude Code skill for producing English, cinematic educational animations with Blender.
+An installable Codex and Claude Code skill for creating fact-checked English cinematic educational videos in Blender.
 
 The skill guides an AI coding agent through the full production process: collecting a precise brief, researching and fact-checking the subject, finding reusable Blender workflows on GitHub, designing the explanation, building the scene, approving one representative frame, animating, burning in subtitles, and verifying the final video.
 

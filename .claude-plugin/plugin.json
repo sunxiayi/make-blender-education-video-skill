@@ -3,7 +3,7 @@
   "name": "blender-education-video",
   "displayName": "Blender Education Video",
   "version": "1.0.0",
-  "description": "Create fact-checked, cinematic educational animations in Blender.",
+  "description": "Create fact-checked cinematic educational videos in Blender with research, reusable assets, approval-frame review, subtitles, and delivery QA.",
   "author": {
     "name": "Sun Xiayi",
     "url": "https://github.com/sunxiayi"

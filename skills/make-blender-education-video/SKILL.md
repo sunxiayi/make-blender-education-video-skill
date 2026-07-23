@@ -1,6 +1,6 @@
 ---
 name: make-blender-education-video
-description: Create high-detail, fact-checked, English cinematic educational animations in Blender for science, engineering, architecture, construction, manufacturing, machines, infrastructure, energy, medicine, biology, computing, and other complex systems. Use when the agent must research or use supplied references, search GitHub for reusable topic-specific Blender workflows and assets, design a visual explanation, match a user-provided video or style direction, build a realistic or stylized Blender scene, burn in readable subtitles, secure approval of one representative frame, and deliver a verified 4K explainer.
+description: Create high-detail, fact-checked English cinematic educational animations in Blender for science, engineering, architecture, construction, manufacturing, machines, infrastructure, energy, medicine, biology, computing, and other complex systems. Use for Blender-based explainer videos that require authoritative research or supplied sources, reusable topic-specific GitHub workflows and assets, a user-provided visual reference or defined style, a realistic or stylized 3D scene, burned-in subtitles, one representative approval frame before full rendering, and verified 4K delivery.
 ---
 
 # Make Blender Education Video
