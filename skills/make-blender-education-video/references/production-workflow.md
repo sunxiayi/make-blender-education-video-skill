@@ -26,6 +26,17 @@ Copy `assets/narration_plan.template.json` after the required intake is complete
 
 Generate a 48 kHz WAV master. Measure the encoded final audio, not only the source. Target approximately −16 LUFS integrated and no true peak above −1.5 dBTP unless the destination requires a different standard.
 
+Treat native-speed narration as the timing master. Never change narration duration to force it into pre-existing shot windows, even by a small amount. Prohibit tempo or rate filters, pitch-preserving time stretching, sample interpolation, and NLE speed controls on generated speech. When timing does not fit:
+
+1. Revise the script if the requested total duration is strict, then regenerate the narration at the intended original TTS speed.
+2. Lock the regenerated waveform without duration-changing processing.
+3. Measure the real cue and section durations.
+4. Rearrange, extend, hold, or visually retime the shots to those measurements.
+5. Regenerate subtitle, overlay, and chapter-card timings from the same audio timeline.
+6. Verify each source cue duration equals its placed duration and record that no post-generation time stretch was used.
+
+Allow sample-rate conversion only when it preserves duration and pitch. Loudness normalization, EQ, compression, and limiting may be applied if they do not alter speech timing.
+
 ## Picture and overlays
 
 Copy `assets/timeline_manifest.template.json`. Select only clean source ranges. Exclude errors, wrong values, stalls, black frames, blocking dialogs, and unstable renders.

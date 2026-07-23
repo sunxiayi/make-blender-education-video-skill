@@ -13,6 +13,7 @@ Create an English cinematic explainer that teaches a correct mental model and me
 - Produce a cinematic explainer only. Do not create a Blender UI tutorial, cursor recording, or hybrid tutorial.
 - Burn English subtitles into the final picture using the required subtitle style below.
 - Default to 16:9, 4K, and 30 fps unless the user requests different delivery specifications.
+- Never speed up, slow down, time-stretch, or time-compress generated narration, including micro-adjustments made only to fit shot boundaries. Treat native-speed narration as timing authority: regenerate it at the intended original speed when needed, then rearrange, extend, or retime the picture edit and rebuild subtitle timings around the resulting waveform.
 
 ## Run the required intake first
 
@@ -105,6 +106,8 @@ Distinguish literal motion from teaching motion. Label impossible camera travel,
 Explain each object, stage, or mechanism through four questions: what it is, what changes or moves, what causes the change, and why it matters to the whole system.
 
 Maintain separate `display` and `tts` strings in English. Create a pronunciation map for acronyms, units, formulas, and product names. Target approximately -16 LUFS integrated, no true peak above -1.5 dBTP, 48 kHz audio, and exact timeline duration.
+
+Generate narration at the intended native TTS speed and lock its waveform before final picture timing. Do not use `atempo`, `asetrate`, Rubber Band, phase-vocoder stretching, sample interpolation, NLE rate controls, or any other duration-changing process on narration. If the spoken material does not fit the requested duration, revise the script and regenerate it at native speed; otherwise let the finished duration change. To restore synchronization, rebuild shot boundaries, holds, transitions, overlays, and subtitle cues from the regenerated audio. Sample-rate conversion such as 24 kHz to 48 kHz is allowed only when it preserves the narration's duration and pitch.
 
 Author captions as ASS using [subtitle.template.ass](assets/subtitle.template.ass) and burn them into every narrated scene. Match the supplied reference image:
 
