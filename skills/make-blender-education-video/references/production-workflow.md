@@ -16,8 +16,6 @@ Do not render a motion sample or any full-video frames before the user explicitl
 
 Voice selection is not an approval gate. Do not present a voice sample, ask for voice approval, or pause production after narration synthesis unless the user explicitly requested a voice audition or comparison.
 
-A low-resolution full-film review edit is not an approval gate and is omitted by default. After the 4K style frame is approved, proceed directly to full animation and final-quality rendering. Create a low-resolution full-film review only when the user explicitly requests one.
-
 ## Blender strategy
 
 Search GitHub for topic-specific Blender workflows and assets before modeling. Record candidates in `brief/github_resource_review.json`; review licenses, provenance, compatibility, dependencies, and code safety before use. Use scripts, Geometry Nodes, instancing, keyframes, rigs, shape keys, simulations, particles, deformers, or material animation as appropriate. Preserve real scale and coordinate conventions. Build reusable systems for exploded views, section cuts, highlights, and flows. Do not build label, legend, chapter-card, or teaching-overlay systems unless the user explicitly requested them. Produce a cinematic explainer rather than recording Blender UI operations.
@@ -49,7 +47,7 @@ Copy `assets/timeline_manifest.template.json`. Select only clean, genuinely anim
 
 Create captions from `assets/subtitle.template.ass` and burn them into the picture unless the user explicitly opted out of subtitles/captions. “No text in the picture,” “no on-screen text,” and requests to remove labels or legends affect optional scene text only; subtitles remain required. Labels, legends, chapter cards, and teaching overlays are universally optional and omitted by default. Use ASS overlays only when the user explicitly requests them. Use large white sans-serif subtitles centered near the bottom, with a dark outline, subtle shadow, no opaque box, generous side margins, and no more than two lines. Inspect exact subtitle frames and any requested overlay frames visually.
 
-Run `assemble_picture.py` in preflight mode, then assemble the final-quality picture. Use motivated cuts and transitions for scale, section, or process changes. Do not generate or request approval of a low-resolution full-film review unless the user explicitly requested one.
+Run `assemble_picture.py` in preflight mode, then assemble the final-quality picture. Use motivated cuts and transitions for scale, section, or process changes.
 
 ## Composition
 
