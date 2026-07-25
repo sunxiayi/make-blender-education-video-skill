@@ -1,8 +1,13 @@
 {
   "project": "detailed Blender education video",
   "language": "English",
-  "voice": "SET_FOR_ENGLISH",
-  "speech_rate": "+0%",
+  "tts_engine": {
+    "model": "hexgrad/Kokoro-82M",
+    "revision": "RECORD_EXACT_MODEL_REVISION",
+    "voice": "SET_APPROVED_ENGLISH_KOKORO_VOICE",
+    "speed": 1.0,
+    "fallback_allowed": false
+  },
   "target_total_duration_seconds": 30.0,
   "loudness_target": {
     "integrated_lufs": -16.0,

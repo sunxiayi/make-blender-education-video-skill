@@ -30,7 +30,7 @@ Define the visual grammar before using it. Assign consistent meanings to color, 
 
 Use for cells, materials, planets, semiconductor structures, ecosystems, and nested systems.
 
-Anchor every scale transition with a known object, labeled dimension, or retained geometric landmark. Avoid an endless zoom that destroys orientation.
+Anchor every scale transition with a known object, a dimension stated in narration/subtitles, or a retained geometric landmark. Optional dimension labels may be used only when the user explicitly requests them. Avoid an endless zoom that destroys orientation.
 
 ## Cause and effect
 
@@ -51,9 +51,14 @@ For each shot, record:
 - learning objective;
 - claim status;
 - starting orientation and scale;
-- one dominant visual action;
+- start state of the subject or process;
+- physical, biological, chemical, informational, or conceptual motion driver;
+- intermediate state that proves the process is occurring;
+- visibly different end state;
+- one dominant subject-space visual action, excluding camera movement;
+- supporting camera action, if any;
 - narration cue;
-- label or legend requirement;
+- optional scene-text request, defaulting to none;
 - literal versus conceptual motion;
 - exit state that prepares the next shot.
 

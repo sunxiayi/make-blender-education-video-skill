@@ -93,7 +93,7 @@ claude --plugin-dir .
 ## Requirements
 
 - Codex or Claude Code with web, filesystem, and shell access
-- Blender
+- Blender installed and runnable. This is a hard prerequisite; download it from the [official Blender website](https://www.blender.org/download/) before using the skill.
 - Python 3.9 or newer
 - FFmpeg and FFprobe; FFmpeg should include H.264/H.265 encoding and libass subtitle support
 - Enough local storage and render capacity for the requested resolution and duration

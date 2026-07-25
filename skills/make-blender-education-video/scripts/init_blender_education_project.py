@@ -26,6 +26,7 @@ TEMPLATES = {
     "timeline_manifest.template.json": "timeline_manifest.json",
     "narration_plan.template.json": "brief/narration_plan.json",
     "github_resource_review.template.json": "brief/github_resource_review.json",
+    "motion_qa.template.json": "qa/motion_qa.json",
     "subtitle.template.ass": "overlays/subtitles.ass",
     "teaching_overlay.template.ass": "overlays/teaching_overlay.ass",
 }
@@ -92,7 +93,7 @@ def main() -> int:
                     "status": "conceptual",
                     "source": "",
                     "source_locator": "",
-                    "visual_treatment": "label as conceptual and not to scale",
+                    "visual_treatment": "disclose through narration/subtitles and distinct visual treatment",
                     "notes": "",
                 },
             ],

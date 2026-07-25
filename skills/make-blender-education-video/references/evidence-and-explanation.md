@@ -2,17 +2,17 @@
 
 ## Define the truth level
 
-Record every factual detail in a claim ledger, including narration, labels, geometry, materials, proportions, sequence, motion, numbers, and causal relationships:
+Record every factual detail in a claim ledger, including narration, any optional labels, geometry, materials, proportions, sequence, motion, numbers, and causal relationships:
 
 | Status | Meaning | Treatment |
 |---|---|---|
 | `verified` | Supported by authoritative evidence | State directly and retain the source |
 | `inferred` | Reasonable conclusion from evidence | Qualify the language |
-| `conceptual` | Teaching abstraction | Label as conceptual, schematic, compressed, or not to scale |
+| `conceptual` | Teaching abstraction | Disclose in narration/subtitles and distinguish visually as conceptual, schematic, compressed, or not to scale |
 
 Prefer primary sources: official documentation, standards, codes, papers, museum or institutional records, manufacturer diagrams, engineering drawings, or direct observation. Use secondary sources to locate evidence or establish context.
 
-Fact-check the outline, storyboard, narration, on-screen text, and final imagery against the ledger. Never add a plausible detail simply because it looks or sounds right. Remove any detail that cannot be verified, or label it clearly as inferred or conceptual. User-provided references are required inputs when supplied, but they do not override contradictory primary evidence.
+Fact-check the outline, storyboard, narration, any optional on-screen text, and final imagery against the ledger. Never add a plausible detail simply because it looks or sounds right. Remove any detail that cannot be verified, or disclose it clearly as inferred or conceptual through narration/subtitles and visual treatment. User-provided references are required inputs when supplied, but they do not override contradictory primary evidence.
 
 ## Separate four kinds of accuracy
 
@@ -55,8 +55,8 @@ Keep separate English `display` and `tts` strings. Use consistent terminology. P
 Verify that:
 
 - every factual detail and every numerical or safety-relevant claim has a source;
-- every concept label matches its visual target;
-- symbolic colors and flows have a legend or clear introduction;
+- every optional concept label matches its visual target;
+- symbolic colors and flows are clearly introduced through narration/subtitles or visual context; a legend is optional and used only when explicitly requested;
 - compressed time and nonliteral motion are disclosed;
 - no decorative detail is presented as evidence;
 - the final summary preserves the original qualifications.

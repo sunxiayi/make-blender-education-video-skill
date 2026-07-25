@@ -186,7 +186,13 @@ def build_parser() -> argparse.ArgumentParser:
     )
     parser.add_argument("--video", type=Path, required=True, help="Cinematic Blender picture master in MP4/MOV")
     parser.add_argument("--narration", type=Path, required=True, help="Narration WAV/AIFF/MP3")
-    parser.add_argument("--captions", type=Path, required=True, help="Required English ASS captions to burn in")
+    caption_group = parser.add_mutually_exclusive_group(required=True)
+    caption_group.add_argument("--captions", type=Path, help="Required English ASS captions to burn in")
+    caption_group.add_argument(
+        "--no-captions",
+        action="store_true",
+        help="Explicitly omit captions only when the user directly opted out of subtitles/captions",
+    )
     parser.add_argument("--overlay", type=Path, help="Optional ASS title, section, and teaching cards")
     parser.add_argument("--output", type=Path, required=True, help="Final .mp4 path")
     parser.add_argument("--codec", choices=["h264", "h265"], default="h265")
@@ -214,9 +220,9 @@ def main() -> int:
     args = build_parser().parse_args()
     video = require_file(args.video, "Blender picture master")
     narration = require_file(args.narration, "narration")
-    captions = require_file(args.captions, "English ASS captions")
+    captions = require_file(args.captions, "English ASS captions") if args.captions else None
     overlay = require_file(args.overlay, "ASS overlay") if args.overlay else None
-    if captions.suffix.lower() != ".ass":
+    if captions and captions.suffix.lower() != ".ass":
         raise SystemExit("Burned-in captions must use the required English .ass template.")
     if overlay and overlay.suffix.lower() != ".ass":
         raise SystemExit("The optional teaching overlay must be an .ass file.")
@@ -279,8 +285,9 @@ def main() -> int:
             temp_dir = Path(temporary)
             staged_captions: Path | None = None
             staged_overlay: Path | None = None
-            staged_captions = temp_dir / "captions.ass"
-            shutil.copy2(captions, staged_captions)
+            if captions:
+                staged_captions = temp_dir / "captions.ass"
+                shutil.copy2(captions, staged_captions)
             if overlay:
                 staged_overlay = temp_dir / "teaching_overlay.ass"
                 shutil.copy2(overlay, staged_overlay)
@@ -291,7 +298,8 @@ def main() -> int:
                 "setsar=1",
                 f"fps={args.fps}",
             ]
-            video_filters.append(f"ass=filename={staged_captions.as_posix()}")
+            if staged_captions:
+                video_filters.append(f"ass=filename={staged_captions.as_posix()}")
             if staged_overlay:
                 video_filters.append(f"ass=filename={staged_overlay.as_posix()}")
             video_chain = f"[0:v:0]{','.join(video_filters)}[vout]"
